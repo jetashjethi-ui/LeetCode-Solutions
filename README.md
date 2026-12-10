@@ -164,6 +164,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0015-3sum](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0031-next-permutation) |
+| [0061-rotate-list](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -288,6 +289,7 @@ Solutions of all the LeetCode questions I have solved.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0061-rotate-list](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0061-rotate-list) |
 | [0142-linked-list-cycle-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
