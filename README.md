@@ -254,6 +254,7 @@ Solutions of all the LeetCode questions I have solved.
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [1922-count-good-numbers](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1922-count-good-numbers) |
 ## Stack
 |  |
@@ -286,6 +287,7 @@ Solutions of all the LeetCode questions I have solved.
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0142-linked-list-cycle-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
