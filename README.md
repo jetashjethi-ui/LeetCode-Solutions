@@ -6,11 +6,13 @@ Solutions of all the LeetCode questions I have solved.
 ## Tree
 |  |
 | ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0410-split-array-largest-sum](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -18,6 +20,7 @@ Solutions of all the LeetCode questions I have solved.
 ## Binary Tree
 |  |
 | ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Array
 |  |
@@ -126,6 +129,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0200-number-of-islands](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
@@ -295,4 +299,12 @@ Solutions of all the LeetCode questions I have solved.
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+## Binary Lifting
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
