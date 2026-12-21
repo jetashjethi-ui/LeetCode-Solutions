@@ -6,6 +6,7 @@ Solutions of all the LeetCode questions I have solved.
 ## Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -15,6 +16,7 @@ Solutions of all the LeetCode questions I have solved.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0099-recover-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0410-split-array-largest-sum](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
@@ -24,6 +26,7 @@ Solutions of all the LeetCode questions I have solved.
 ## Binary Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -134,6 +137,7 @@ Solutions of all the LeetCode questions I have solved.
 |  |
 | ------- |
 | [0079-word-search](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0079-word-search) |
+| [0099-recover-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0130-surrounded-regions](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0200-number-of-islands) |
