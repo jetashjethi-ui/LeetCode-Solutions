@@ -94,6 +94,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0410-split-array-largest-sum](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Greedy
 |  |
 | ------- |
@@ -182,6 +183,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0210-course-schedule-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Two Pointers
 |  |
 | ------- |
@@ -301,6 +303,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0207-course-schedule](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -344,4 +347,9 @@ Solutions of all the LeetCode questions I have solved.
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Shortest Path
+|  |
+| ------- |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 <!---LeetCode Topics End-->
