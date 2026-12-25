@@ -151,6 +151,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
@@ -164,6 +165,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0542-01-matrix](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1020-number-of-enclaves) |
@@ -183,6 +185,7 @@ Solutions of all the LeetCode questions I have solved.
 | [0207-course-schedule](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -344,16 +347,19 @@ Solutions of all the LeetCode questions I have solved.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/jetashjethi-ui/LeetCode-Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Bellman–Ford Algorithm
