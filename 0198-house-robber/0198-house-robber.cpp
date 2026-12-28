@@ -1,16 +1,16 @@
 class Solution {
 public:
-    int money(vector<int>&nums,int idx,vector<int>&dp){
-        if(idx>=nums.size()){
-            return 0;
-        }
-        if(dp[idx]!=-1){return dp[idx];}
-        int pick=nums[idx]+money(nums,idx+2,dp);
-        int not_pick=money(nums,idx+1,dp);
-        return dp[idx]=max(pick,not_pick);
-    }
     int rob(vector<int>& nums) {
+        if(nums.size()==0){return 0;}
+        if(nums.size()==1){return nums[0];}
         vector<int>dp(nums.size(),-1);
-        return money(nums,0,dp);
+        dp[0]=nums[0];
+        dp[1]=max(nums[0],nums[1]);
+        for(int i=2;i<nums.size();i++){
+            int pick=nums[i]+dp[i-2];
+            int not_pick=dp[i-1];
+            dp[i]=max(pick,not_pick);
+        }
+        return dp[nums.size()-1];
     }
 };
