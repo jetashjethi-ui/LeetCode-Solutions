@@ -1,20 +1,19 @@
 class Solution {
 public:
-    int uniquePaths(int m, int n) {
-        vector<int>dp(n,0); 
-        dp[0]=1;
-        for(int i=0;i<m;i++){
-            vector<int> curr(n);
-            for(int j=0;j<n;j++){
-                if(j-1>=0){
-                    curr[j]=dp[j]+curr[j-1];
-                }
-                else{
-                    curr[j]=dp[j];
-                }
-            }
-            dp=curr;
+    int ans(int m,int n,vector<vector<int>>&dp){
+        if(m<0||n<0){
+            return 0;
         }
-        return dp[n-1];
+        if(m==0&&n==0){
+            return 1;
+        }
+        if(dp[m][n]!=-1){return dp[m][n];}
+        int left=ans(m-1,n,dp);
+        int right=ans(m,n-1,dp);
+        return dp[m][n]=left+right;
+    }
+    int uniquePaths(int m, int n) {
+        vector<vector<int>>dp(m,vector<int>(n,-1));
+        return ans(m-1,n-1,dp);
     }
 };
